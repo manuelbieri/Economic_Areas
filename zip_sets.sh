@@ -4,3 +4,9 @@ do
   zip ./Sets/$i.zip ./Images/Indicators/$i/*
   echo $i
 done
+
+for i in 'Logistics';
+do
+  zip ./Sets/$i.zip ./Images/Infrastructure/$i/*
+  echo $i
+done
