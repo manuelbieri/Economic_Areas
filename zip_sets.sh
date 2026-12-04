@@ -5,7 +5,7 @@ do
   echo $i
 done
 
-for i in 'Logistics';
+for i in 'Logistics' 'Economy';
 do
   zip ./Sets/$i.zip ./Images/Infrastructure/$i/*
   echo $i
