@@ -58,3 +58,42 @@ See https://manuelbieri.ch/Economic_Areas for specific maps.
    - **Units:** EUR/person
 
 2. **Employment rate**
+
+### OpenStreetMap
+
+Overpass-Queries for https://overpass-turbo.eu/.
+
+#### Highways
+
+```{Overpass QL}
+[out:json] [timeout:900];
+    {{geocodeArea:Germany}} -> .area_0;
+(
+    way["highway"="motorway"](area.area_0);
+    way["highway"="trunk"](area.area_0);
+);
+out geom;
+```
+
+Including bridges:
+
+```{Overpass QL}
+
+```
+
+#### Railways
+
+```{Overpass QL}
+[out:json] [timeout:900];
+    {{geocodeArea:Germany}} -> .area_0;
+(
+    way["railway"="rail"](area.area_0);
+);
+out geom;
+```
+
+Including bridges:
+
+```{Overpass QL}
+
+```
