@@ -75,12 +75,6 @@ Overpass-Queries for https://overpass-turbo.eu/.
 out geom;
 ```
 
-Including bridges:
-
-```{Overpass QL}
-
-```
-
 #### Railways
 
 ```{Overpass QL}
@@ -92,8 +86,21 @@ Including bridges:
 out geom;
 ```
 
-Including bridges:
+Build railway index:
+
+- Railway gauge for standard (1435mm) and broad (1524mmm=)
+- Maximum speed above and below 125 km/h (half the high speed definition by UCI)
 
 ```{Overpass QL}
-
+CASE
+  WHEN "gauge" LIKE '%14%' AND "maxspeed" < 125 THEN 0
+  WHEN "gauge" LIKE '%15%' AND "maxspeed" < 125 THEN 1
+  WHEN "gauge" LIKE '%14%' AND "maxspeed" >= 125 THEN 2
+  WHEN "gauge" LIKE '%15%' AND "maxspeed" >= 125 THEN 3
+  WHEN "gauge" IS NULL AND "maxspeed" < 125 THEN 4
+  WHEN "gauge" IS NULL AND "maxspeed" >= 125 THEN 5
+  WHEN "gauge" LIKE '%14%' AND "maxspeed" IS NULL THEN 6
+  WHEN "gauge" LIKE '%15%' AND "maxspeed" IS NULL THEN 7
+  ELSE 8
+END
 ```
