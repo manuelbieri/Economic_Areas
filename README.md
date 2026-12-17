@@ -12,17 +12,17 @@ The maps are available on [manuelbieri.ch/Economic_Areas/](https://manuelbieri.c
 
 The maps use the European definitions of [statistical regions (NUTS) and local administrative units (LAU)](https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units).
 
-| Indicator | Year | Unit or calculation | Source |
-| --- | --- | --- | --- |
-| Population density | 2022 | People per km² | [Eurostat](https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/local-administrative-units) |
-| GDP per capita | 2022 | GDP / total population | [Eurostat](https://ec.europa.eu/eurostat/databrowser/product/page/nama_10r_3gdp__custom_19729509) |
-| Employment rate | 2022 | Employed people / total population | [Eurostat](https://ec.europa.eu/eurostat/databrowser/product/page/nama_10r_3empers__custom_19763219) |
-| House prices | 2026 | Price per m² | [EREI](https://erei.iwh-halle.de/dashboard/)[^erei] |
-| Rents | 2026 | Rent per m² | [EREI](https://erei.iwh-halle.de/dashboard/)[^erei] |
+| Indicator | Year | Unit or calculation | Level  | Source |
+| --- | --- | --- |---| --- |
+| Population density | 2022 | People per km² | LAU  | [Eurostat](https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/local-administrative-units)[^euro] |
+| GDP per capita | 2022 | GDP / total population | NUTS3  | [Eurostat](https://ec.europa.eu/eurostat/databrowser/product/page/nama_10r_3gdp__custom_19729509)[^euro] |
+| Employment rate | 2022 | Employed people / total population | NUTS3  | [Eurostat](https://ec.europa.eu/eurostat/databrowser/product/page/nama_10r_3empers__custom_19763219)[^euro] |
+| House prices | 2026 | Price per m² | NUTS3  | [EREI](https://erei.iwh-halle.de/dashboard/)[^erei] |
+| Rents | 2026 | Rent per m² | NUTS3  | [EREI](https://erei.iwh-halle.de/dashboard/)[^erei] |
 
-[^erei]: Koetter, M., Noth, F., & Woebbeking, F. (2026). *European Real Estate Index (EREI): A near-real-time European Real Estate Index EREI: Monthly listing prices and rents for residential real estate.* IWH Technical Reports No. 2/2026.
+[^euro]: Data was retrieved in January 2026. Due to ongoing updates to the Eurostat database, current values for the same period may differ.
 
-
+[^erei]: Koetter, M., Noth, F., & Woebbeking, F. (2026). *European Real Estate Index (EREI): A near-real-time European Real Estate Index EREI: Monthly listing prices and rents for residential real estate.* IWH Technical Reports No. 2/2026. Data was retrieved in December 2026 from the [official EREI-API](https://erei.iwh-halle.de/dashboard/).
 
 ### Road and Railway Data
 
