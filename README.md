@@ -4,6 +4,8 @@
 
 The maps were created with QGIS 3.44.16 using the data sources described below. The source files are available upon reasonable request.
 
+The maps are available on [manuelbieri.ch/Economic_Areas/](https://manuelbieri.ch/Economic_Areas/).
+
 ## Data
 
 ### Economic Data
