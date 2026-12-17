@@ -1,21 +1,32 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 <head>
     <meta charset="UTF-8">
-    <title>Wirtschaftsräume</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Infrastruktur und Wirtschaftsräume in Europa</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="atlas.css">
 </head>
 <body>
-    <nav class="navbar navbar-expand-lg navbar-light bg-light p-2 sticky-top">
-        <a class="navbar-brand" href="#">Wirtschaftsräume in Europa</a>
+    <header class="masthead">
+        <h1>Infrastruktur und<br> Wirtschaftsräume <span>in Europa</span></h1>
+    </header>
+
+    <nav class="atlas-nav" aria-label="Seitennavigation">
+        <a href="#daten">Daten</a>
+        <a href="#infrastruktur">Infrastruktur</a>
+        <a href="#wirtschaftliche-indikatoren"><span>Wirtschaftliche&nbsp;</span>Indikatoren</a>
+        <a class="repository" href="https://github.com/manuelbieri/Economic_Areas"
+           aria-label="Alle Karten und Informationen im GitHub-Repository">
+            <svg width="20" height="20" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                <path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.49c-2.23.48-2.7-.95-2.7-.95-.36-.92-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.72 1.22 1.88.87 2.34.66.07-.52.28-.87.51-1.07-1.78-.2-3.65-.89-3.65-3.95 0-.88.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.7 7.7 0 0 1 8 3.86c.68 0 1.36.09 2 .27 1.52-1.03 2.19-.82 2.19-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.88 3.75-3.66 3.95.29.25.54.74.54 1.5v2.18c0 .21.15.46.55.38A8 8 0 0 0 8 0Z"/>
+            </svg>
+            <span>GitHub-Repository</span>
+        </a>
     </nav>
 
-    <p class="p-3">
-        Alle Karten und die dazugehörigen Informationen sind im <a href="https://github.com/manuelbieri/Economic_Areas">GitHub-Repository</a> abrufbar.
-    </p>
-
-    <h1 class="text-center m-3">Daten</h1>
+    <h2 id="daten" class="h1 text-center m-3 mt-4">Daten</h2>
 
     <p class="p-3">
         Die in den Karten verwendeten Gebietseinheiten entsprechen den europäischen Definitionen für
@@ -35,7 +46,7 @@
             <tbody>
                 <tr>
                     <th scope="row">Bevölkerungsdichte</th>
-                    <td>2023</td>
+                    <td>2022</td>
                     <td>Bevölkerung pro km²</td>
                     <td><a href="https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/local-administrative-units">Eurostat</a></td>
                 </tr>
@@ -87,166 +98,90 @@
     </div>
     
     <section lang="de" aria-labelledby="infrastruktur">
-        <h1 id="infrastruktur" class="text-center m-3">Infrastruktur</h1>
+        <h2 id="infrastruktur" class="h1 text-center m-3">Infrastruktur</h2>
+        <p class="mx-3">
+            Die Karten zeigen ausgewählte Autobahnen und Bahnstrecken in Europa sowie APS-2-Standorte,
+            Häfen und Flugplätze. Die beiden Karten zum Schienennetz unterscheiden zwischen Normal- und Breitspur.
+            Die erste hebt elektrifizierte Strecken hervor, die zweite Strecken mit dem
+            European Train Control System (ETCS).
+        </p>
 
+        <div id="verkehrsnetze" class="vstack gap-3 mx-3 text-center">
+            <section class="vstack gap-3" aria-labelledby="autobahnen">
+                <h3 id="autobahnen" class="h2 mb-0">Autobahnen</h3>
+                <a href="Maps/Infrastructure/Road.png">
+                    <img class="img-fluid border" src="Maps/Infrastructure/Road.png" width="3992" height="2480"
+                         loading="lazy" alt="Autobahnen und APS-2-Standorte in Europa">
+                </a>
+            </section>
+            <section class="vstack gap-3" aria-labelledby="bahnlinien">
+                <h3 id="bahnlinien" class="h2 mb-0">Bahnlinien</h3>
+                <a href="Maps/Infrastructure/Rail_gauge_electrified.png">
+                    <img class="img-fluid border" src="Maps/Infrastructure/Rail_gauge_electrified.png" width="3992" height="2480"
+                         loading="lazy" alt="Europäische Bahnstrecken nach Spurbreite und Elektrifizierung">
+                </a>
+                <a href="Maps/Infrastructure/Rail_gauge_etcs.png">
+                    <img class="img-fluid border" src="Maps/Infrastructure/Rail_gauge_etcs.png" width="3992" height="2480"
+                         loading="lazy" alt="Europäische Bahnstrecken nach Spurbreite und ETCS-Ausrüstung">
+                </a>
+            </section>
+        </div>
+    </section>
 
-
-        <h2 class="text-center m-3">Logistik</h2>
+    <section lang="de" aria-labelledby="wirtschaftliche-indikatoren">
+        <h2 id="wirtschaftliche-indikatoren" class="h1 text-center m-3">Wirtschaftliche Indikatoren</h2>
+        <p class="mx-3">Die Karten kombinieren das BIP pro Kopf mit der Bevölkerungsdichte und markieren virtuelle Grenzen.</p>
 
         <div class="fluid-container m-3">
             <table class="table table-bordered">
                 <tr>
+                    <td colspan="2">
+                        <h3 class="h5">Boom</h3>
+                        <p class="mb-0">Die Karte zeigt den grenzüberschreitenden Wirtschaftsraum BeNeDeu um Amsterdam, Brüssel und Köln.</p>
+                    </td>
+                </tr>
+                <tr>
                     <td class="w-50">
-                        <p>
-                            Die Karten zeigen das europäische Schienen- und Strassennetz mit den APS-2-Standorten
-                            sowie die Suwałki-Lücke. Zwei Karten zum Schienennetz zeigen die Verteilung von Standard-
-                            und Breitspur sowie die Höchstgeschwindigkeiten auf den Bahnstrecken.
-                        </p>
-                        <a class="btn btn-primary" href="Sets/Logistics.zip" download="Logistics.zip">Logistics.zip herunterladen</a>
+                        <object type="application/pdf" class="w-100" height="600" title="Boom in Farbe"
+                                data="Maps/Indicators/Boom.pdf#view=FitH">
+                            <a href="Maps/Indicators/Boom.pdf">Boom in Farbe (PDF)</a>
+                        </object>
                     </td>
-                    <td>
-                        <object type="application/pdf" class="w-100" height="600" title="Suwałki-Lücke"
-                                data="Images/Infrastructure/Logistics/Suwalki_gap.pdf#view=FitV">
-                            <a href="Images/Infrastructure/Logistics/Suwalki_gap.pdf">Suwałki-Lücke (PDF)</a>
+                    <td class="w-50">
+                        <object type="application/pdf" class="w-100" height="600" title="Boom in Schwarz-Weiss"
+                                data="Maps/Indicators/Boom_bw.pdf#view=FitH">
+                            <a href="Maps/Indicators/Boom_bw.pdf">Boom in Schwarz-Weiss (PDF)</a>
                         </object>
                     </td>
                 </tr>
-                <tr>
-                    <td>
-                        <object type="application/pdf" class="w-100" height="600" title="Strassennetz"
-                                data="Images/Infrastructure/Logistics/APS_roads.pdf#view=FitH">
-                            <a href="Images/Infrastructure/Logistics/APS_roads.pdf">Strassennetz (APS)</a>
-                        </object>
-                    </td>
-                    <td>
+            </table>
 
-                        <object type="application/pdf" class="w-100" height="600" title="Schienennetz"
-                                data="Images/Infrastructure/Logistics/APS_rail.pdf#view=FitH">
-                            <a href="Images/Infrastructure/Logistics/APS_rail.pdf">Schienennetz (APS)</a>
-                        </object>
+            <table class="table table-bordered">
+                <tr>
+                    <td colspan="2">
+                        <h3 class="h5">Tristesse</h3>
+                        <p class="mb-0">
+                            Die Karte zeigt Sachsen-Anhalt, Thüringen und Sachsen sowie die polnischen Regionen
+                            um Poznań, Wrocław und Łódź.
+                        </p>
                     </td>
                 </tr>
                 <tr>
-                    <td>
-                        <object type="application/pdf" class="w-100" height="600" title="Spurbreiten im Schienennetz"
-                                data="Images/Infrastructure/Logistics/APS_rail_gauge.pdf#view=FitH">
-                            <a href="Images/Infrastructure/Logistics/APS_rail_gauge.pdf">Spurbreiten im Schienennetz (PDF)</a>
+                    <td class="w-50">
+                        <object type="application/pdf" class="w-100" height="600" title="Tristesse in Farbe"
+                                data="Maps/Indicators/Tristesse.pdf#view=FitH">
+                            <a href="Maps/Indicators/Tristesse.pdf">Tristesse in Farbe (PDF)</a>
                         </object>
                     </td>
-                    <td>
-                        <object type="application/pdf" class="w-100" height="600" title="Höchstgeschwindigkeiten im Schienennetz"
-                                data="Images/Infrastructure/Logistics/APS_rail_speed.pdf#view=FitH">
-                            <a href="Images/Infrastructure/Logistics/APS_rail_speed.pdf">Höchstgeschwindigkeiten im Schienennetz (PDF)</a>
+                    <td class="w-50">
+                        <object type="application/pdf" class="w-100" height="600" title="Tristesse in Schwarz-Weiss"
+                                data="Maps/Indicators/Tristesse_bw.pdf#view=FitH">
+                            <a href="Maps/Indicators/Tristesse_bw.pdf">Tristesse in Schwarz-Weiss (PDF)</a>
                         </object>
                     </td>
                 </tr>
             </table>
         </div>
-
-        <section aria-labelledby="verkehrsnetze">
-            <h2 id="verkehrsnetze" class="text-center m-3">Wirtschaftsräume</h2>
-
-            <div class="fluid-container m-3">
-                <table class="table table-bordered">
-                    <tr>
-                        <td class="w-50">
-                            <p>
-                                Die Schienennetzkarten zeigen Strecken in Berlin und Brandenburg, in Sachsen-Anhalt,
-                                Thüringen und Sachsen, an Rhein und Main sowie in Teilen Belgiens, der Niederlande
-                                und Nordrhein-Westfalens (BeNeDeu).
-                            </p>
-                            <a class="btn btn-primary" href="Sets/Economy.zip" download="Economy.zip">Economy.zip herunterladen</a>
-                        </td>
-                        <td>
-                            <object type="application/pdf" class="w-100" height="600" title="Schienennetz in Berlin und Brandenburg"
-                                    data="Images/Infrastructure/Economy/rail_berlin.pdf#view=FitV">
-                                <a href="Images/Infrastructure/Economy/rail_berlin.pdf">Schienennetz in Berlin und Brandenburg (PDF)</a>
-                            </object>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td>
-                            <object type="application/pdf" class="w-100" height="600"
-                                    title="Schienennetz in Sachsen-Anhalt, Thüringen und Sachsen"
-                                    data="Images/Infrastructure/Economy/rail_saxony_anhalt.pdf#view=FitV">
-                                <a href="Images/Infrastructure/Economy/rail_saxony_anhalt.pdf">Schienennetz in Sachsen-Anhalt, Thüringen und Sachsen (PDF)</a>
-                            </object>
-                        </td>
-                        <td>
-                            <object type="application/pdf" class="w-100" height="600" title="Schienennetz an Rhein und Main"
-                                    data="Images/Infrastructure/Economy/rail_rhine.pdf#view=FitV">
-                                <a href="Images/Infrastructure/Economy/rail_rhine.pdf">Schienennetz an Rhein und Main (PDF)</a>
-                            </object>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td>
-                            <object type="application/pdf" class="w-100" height="600" title="Schienennetz im Wirtschaftsraum BeNeDeu"
-                                    data="Images/Infrastructure/Economy/rail_BeNeLu.pdf#view=FitV">
-                                <a href="Images/Infrastructure/Economy/rail_BeNeLu.pdf">Schienennetz im Wirtschaftsraum BeNeDeu (PDF)</a>
-                            </object>
-                        </td>
-                        <td></td>
-                    </tr>
-                </table>
-            </div>
-
-            <section aria-labelledby="wirtschaftliche-indikatoren">
-                <h3 id="wirtschaftliche-indikatoren" class="text-center m-3">Wirtschaftliche Indikatoren</h3>
-                <p class="mx-3">Die Karten kombinieren das BIP pro Kopf mit der Bevölkerungsdichte und markieren virtuelle Grenzen.</p>
-
-                <div class="fluid-container m-3">
-                    <table class="table table-bordered">
-                        <tr>
-                            <td colspan="2">
-                                <h4 class="h5">Boom</h4>
-                                <p class="mb-0">Die Karte zeigt den grenzüberschreitenden Wirtschaftsraum BeNeDeu um Amsterdam, Brüssel und Köln.</p>
-                            </td>
-                        </tr>
-                        <tr>
-                            <td class="w-50">
-                                <object type="application/pdf" class="w-100" height="600" title="Boom in Farbe"
-                                        data="Images/Indicators/Boom.pdf#view=FitH">
-                                    <a href="Images/Indicators/Boom.pdf">Boom in Farbe (PDF)</a>
-                                </object>
-                            </td>
-                            <td class="w-50">
-                                <object type="application/pdf" class="w-100" height="600" title="Boom in Schwarz-Weiss"
-                                        data="Images/Indicators/Boom_bw.pdf#view=FitH">
-                                    <a href="Images/Indicators/Boom_bw.pdf">Boom in Schwarz-Weiss (PDF)</a>
-                                </object>
-                            </td>
-                        </tr>
-                    </table>
-
-                    <table class="table table-bordered">
-                        <tr>
-                            <td colspan="2">
-                                <h4 class="h5">Tristesse</h4>
-                                <p class="mb-0">
-                                    Die Karte zeigt Sachsen-Anhalt, Thüringen und Sachsen sowie die polnischen Regionen
-                                    um Poznań, Wrocław und Łódź.
-                                </p>
-                            </td>
-                        </tr>
-                        <tr>
-                            <td class="w-50">
-                                <object type="application/pdf" class="w-100" height="600" title="Tristesse in Farbe"
-                                        data="Images/Indicators/Tristesse.pdf#view=FitH">
-                                    <a href="Images/Indicators/Tristesse.pdf">Tristesse in Farbe (PDF)</a>
-                                </object>
-                            </td>
-                            <td class="w-50">
-                                <object type="application/pdf" class="w-100" height="600" title="Tristesse in Schwarz-Weiss"
-                                        data="Images/Indicators/Tristesse_bw.pdf#view=FitH">
-                                    <a href="Images/Indicators/Tristesse_bw.pdf">Tristesse in Schwarz-Weiss (PDF)</a>
-                                </object>
-                            </td>
-                        </tr>
-                    </table>
-                </div>
-            </section>
-        </section>
     </section>
 
 </body>

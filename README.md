@@ -14,7 +14,7 @@ The maps use the European definitions of [statistical regions (NUTS) and local a
 
 | Indicator | Year | Unit or calculation | Source |
 | --- | --- | --- | --- |
-| Population density | 2023 | People per km² | [Eurostat](https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/local-administrative-units) |
+| Population density | 2022 | People per km² | [Eurostat](https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/local-administrative-units) |
 | GDP per capita | 2022 | GDP / total population | [Eurostat](https://ec.europa.eu/eurostat/databrowser/product/page/nama_10r_3gdp__custom_19729509) |
 | Employment rate | 2022 | Employed people / total population | [Eurostat](https://ec.europa.eu/eurostat/databrowser/product/page/nama_10r_3empers__custom_19763219) |
 | House prices | 2026 | Price per m² | [EREI](https://erei.iwh-halle.de/dashboard/)[^erei] |

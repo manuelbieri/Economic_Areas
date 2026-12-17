@@ -1,0 +1,115 @@
+:root {
+    --nav-height: 3.5rem;
+    --page-inset: clamp(1rem, 5vw, 6rem);
+    --ink: #0a2139;
+    scroll-padding-top: calc(var(--nav-height) + 1rem);
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, sans-serif;
+}
+
+.masthead {
+    --header-bg: #eef0f2;
+    --fade-start: 46%;
+    --fade-end: 75%;
+    --map-size: 60% auto;
+    padding: clamp(2rem, 3.8vw, 4.5rem) var(--page-inset);
+    color: var(--ink);
+    background:
+        linear-gradient(90deg, var(--header-bg) var(--fade-start), transparent var(--fade-end)),
+        url("atlas.svg") right center / var(--map-size) no-repeat,
+        var(--header-bg);
+}
+
+.masthead h1 {
+    margin: 0;
+    color: inherit;
+    font-size: clamp(2rem, 4.2vw, 4.5rem);
+    font-weight: 650;
+    letter-spacing: -.025em;
+    line-height: 1.1;
+}
+
+.atlas-nav {
+    position: sticky;
+    top: 0;
+    z-index: 1020;
+    display: flex;
+    align-items: center;
+    gap: clamp(1rem, 3vw, 3rem);
+    height: var(--nav-height);
+    padding-inline: var(--page-inset);
+    background: white;
+    box-shadow: 0 1px #d9e2eb, 0 3px 12px #0a213909;
+    font-size: .95rem;
+    font-weight: 600;
+}
+
+.atlas-nav a {
+    display: inline-flex;
+    align-items: center;
+    height: 100%;
+    color: var(--ink);
+    text-decoration: none;
+}
+
+.atlas-nav a:is(:hover, :focus-visible) {
+    color: #075bb5;
+    box-shadow: inset 0 -3px currentColor;
+}
+
+.atlas-nav .repository {
+    margin-left: auto;
+    gap: .55rem;
+    font-size: .875rem;
+}
+
+@media (max-width: 48rem) {
+    .masthead {
+        --map-size: auto 100%;
+        --fade-start: 56%;
+        --fade-end: 96%;
+    }
+
+    .atlas-nav .repository :is(span, svg:last-child) {
+        display: none;
+    }
+
+    .atlas-nav .repository {
+        padding-inline: .5rem;
+    }
+}
+
+@media (max-width: 42rem) {
+    .masthead h1 {
+        font-size: clamp(1.5rem, 8.5vw, 2.25rem);
+    }
+
+    .masthead h1 span {
+        display: block;
+    }
+}
+
+@media (max-width: 36rem) {
+    .atlas-nav {
+        gap: 3vw;
+        font-size: clamp(.75rem, 3.6vw, .9rem);
+    }
+
+    .atlas-nav span {
+        display: none;
+    }
+}
+
+#verkehrsnetze img {
+    display: block;
+    margin-inline: auto;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: calc(100vh - var(--nav-height) - 1rem);
+    max-height: calc(100svh - var(--nav-height) - 1rem);
+    object-fit: contain;
+}

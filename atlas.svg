@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="900" height="360" viewBox="0 0 900 360" fill="none">
+    <defs>
+        <pattern id="grid" x="12" y="28" width="76" height="76" patternUnits="userSpaceOnUse">
+            <path d="M0 38H76M38 0V76" stroke="#627889" stroke-opacity=".12"/>
+            <path d="M34 38H42M38 34V42" stroke="#627889" stroke-opacity=".48"/>
+        </pattern>
+        <path id="ridge" d="M-70 175C74 99 117 188 209 138S219 24 361 49
+            S466 58 505 -17S648 -13 656 -113"/>
+        <path id="slope" d="M283 523C360 399 426 487 521 415S550 285 674 304
+            S721 224 798 193S964 224 986 107"/>
+        <path id="hill" d="M620 -168C705 -154 649 -4 755 -46S866 -12 963 -48"/>
+        <g id="contours">
+            <use xlink:href="#ridge"/>
+            <use xlink:href="#slope"/>
+            <use xlink:href="#hill"/>
+        </g>
+        <g id="band">
+            <use xlink:href="#contours" stroke-width="1.25"/>
+            <use xlink:href="#contours" x="5" y="7"/>
+            <use xlink:href="#contours" x="10" y="14"/>
+            <use xlink:href="#contours" x="15" y="21"/>
+            <use xlink:href="#contours" x="20" y="28"/>
+        </g>
+        <g id="station">
+            <circle r="14" fill="#008579" fill-opacity=".16"/>
+            <circle r="6.5" fill="#0b304a" stroke="#008579" stroke-width="2"/>
+            <circle r="2.5" fill="#fff"/>
+        </g>
+    </defs>
+    <path fill="url(#grid)" d="M0 0H900V360H0z"/>
+    <g stroke="#748a99" stroke-opacity=".32" stroke-width=".75">
+        <use xlink:href="#band" x="-75" y="-105"/>
+        <use xlink:href="#band" x="-50" y="-70"/>
+        <use xlink:href="#band" x="-25" y="-35"/>
+        <use xlink:href="#band"/>
+        <use xlink:href="#band" x="25" y="35"/>
+        <use xlink:href="#band" x="50" y="70"/>
+    </g>
+    <g stroke="#668196" stroke-width="1.5" stroke-dasharray="5 5" opacity=".66">
+        <path d="M269 -8L357 80Q368 91 383 91H448Q468 91 482 105L537 160
+                 M435 258H524Q540 258 552 270L653 371"/>
+        <path d="M742 223H809Q826 223 838 235L912 309"/>
+    </g>
+    <path d="M537 -10V62Q537 78 548 89L666 207Q682 223 704 223H742
+             L777 258Q789 270 789 286V380" stroke="#4879a2" stroke-width="2.5"/>
+    <g stroke="#008579" stroke-width="3" stroke-linejoin="round">
+        <path d="M128 389L249 268Q259 258 274 258H419Q435 258 447 246L537 156
+                 Q545 148 561 148H700Q716 148 728 136L781 83Q792 72 807 72H912"/>
+    </g>
+    <g fill="#0b304a">
+        <circle cx="480" cy="213" r="3.5"/>
+        <circle cx="754" cy="110" r="3.5"/>
+        <circle cx="871" cy="72" r="3.5"/>
+        <circle cx="537" cy="42" r="3.5"/>
+        <circle cx="789" cy="325" r="3.5"/>
+    </g>
+    <use xlink:href="#station" x="394" y="258"/>
+    <use xlink:href="#station" x="607" y="148"/>
+    <use xlink:href="#station" x="742" y="223"/>
+    <use xlink:href="#station" x="815" y="72"/>
+</svg>
