@@ -1,4 +1,4 @@
-# Economic Areas
+# Infrastructure and Economic Areas in Europe
 
 ## Maps
 
@@ -10,7 +10,7 @@ The maps are available on [manuelbieri.ch/Economic_Areas/](https://manuelbieri.c
 
 ### Economic Data
 
-The maps use the European definitions of [statistical regions (NUTS) and local administrative units (LAU)](https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units).
+The maps use the European definitions of [nomenclature of territorial units for statistics (NUTS) and local administrative units (LAU)](https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units).
 
 | Indicator | Year | Unit or calculation | Level  | Source |
 | --- | --- | --- |---| --- |
