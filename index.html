@@ -47,7 +47,7 @@
             <tbody>
                 <tr>
                     <th scope="row">Bevölkerungsdichte</th>
-                    <td>2022</td>
+                    <td>2023</td>
                     <td>Bevölkerung pro km²</td>
                     <td>LAU</td>
                     <td>
@@ -128,21 +128,15 @@
         <div id="verkehrsnetze" class="vstack gap-3 mx-3 text-center">
             <section class="vstack gap-3" aria-labelledby="autobahnen">
                 <h3 id="autobahnen" class="h2 mb-0">Autobahnen</h3>
-                <a href="Maps/Infrastructure/Road.png">
-                    <img class="img-fluid border" src="Maps/Infrastructure/Road.png" width="3992" height="2480"
-                         loading="lazy" alt="Autobahnen und APS-2-Standorte in Europa">
-                </a>
+                <img class="img-fluid border" src="Maps/Infrastructure/Road.png" width="3992" height="2480"
+                     loading="lazy" alt="Autobahnen und APS-2-Standorte in Europa">
             </section>
             <section class="vstack gap-3" aria-labelledby="bahnlinien">
                 <h3 id="bahnlinien" class="h2 mb-0">Bahnlinien</h3>
-                <a href="Maps/Infrastructure/Rail_gauge_electrified.png">
-                    <img class="img-fluid border" src="Maps/Infrastructure/Rail_gauge_electrified.png" width="3992" height="2480"
-                         loading="lazy" alt="Europäische Bahnstrecken nach Spurbreite und Elektrifizierung">
-                </a>
-                <a href="Maps/Infrastructure/Rail_gauge_etcs.png">
-                    <img class="img-fluid border" src="Maps/Infrastructure/Rail_gauge_etcs.png" width="3992" height="2480"
-                         loading="lazy" alt="Europäische Bahnstrecken nach Spurbreite und ETCS-Ausrüstung">
-                </a>
+                <img class="img-fluid border" src="Maps/Infrastructure/Rail_gauge_electrified.png" width="3992" height="2480"
+                     loading="lazy" alt="Europäische Bahnstrecken nach Spurbreite und Elektrifizierung">
+                <img class="img-fluid border" src="Maps/Infrastructure/Rail_gauge_etcs.png" width="3992" height="2480"
+                     loading="lazy" alt="Europäische Bahnstrecken nach Spurbreite und ETCS-Ausrüstung">
             </section>
         </div>
     </section>
@@ -155,22 +149,82 @@
             <table class="table table-bordered">
                 <tr>
                     <td colspan="2">
-                        <h3 class="h5">Boom</h3>
-                        <p class="mb-0">Die Karte zeigt den grenzüberschreitenden Wirtschaftsraum BeNeDeu um Amsterdam, Brüssel und Köln.</p>
+                        <h3 class="h5">Boom – BeNe</h3>
+                        <p class="mb-0">
+                            Die Karten zeigen den grenzüberschreitenden Wirtschaftsraum in Belgien,
+                            den Niederlanden und Deutschland.
+                        </p>
                     </td>
                 </tr>
                 <tr>
+                    <th colspan="2">Übersicht</th>
+                </tr>
+                <tr>
                     <td class="w-50">
-                        <object type="application/pdf" class="w-100" height="600" title="Boom in Farbe"
-                                data="Maps/Indicators/Boom.pdf#view=FitH">
-                            <a href="Maps/Indicators/Boom.pdf">Boom in Farbe (PDF)</a>
-                        </object>
+                        <iframe class="w-100 d-block" height="600" loading="lazy"
+                                title="Boom – BeNe – Übersicht in Farbe"
+                                src="Maps/Indicators/Boom_BeNe/BeNeDeu_Boom_clean.pdf#view=FitH&amp;toolbar=0"></iframe>
                     </td>
                     <td class="w-50">
-                        <object type="application/pdf" class="w-100" height="600" title="Boom in Schwarz-Weiss"
-                                data="Maps/Indicators/Boom_bw.pdf#view=FitH">
-                            <a href="Maps/Indicators/Boom_bw.pdf">Boom in Schwarz-Weiss (PDF)</a>
-                        </object>
+                        <iframe class="w-100 d-block" height="600" loading="lazy"
+                                title="Boom – BeNe – Übersicht in Schwarz-Weiss"
+                                src="Maps/Indicators/Boom_BeNe/BeNeDeu_Boom_clean_bw.pdf#view=FitH&amp;toolbar=0"></iframe>
+                    </td>
+                </tr>
+                <tr>
+                    <th colspan="2">Mit Bahnlinien</th>
+                </tr>
+                <tr>
+                    <td class="w-50">
+                        <iframe class="w-100 d-block" height="600" loading="lazy"
+                                title="Boom – BeNe – Mit Bahnlinien in Farbe"
+                                src="Maps/Indicators/Boom_BeNe/BeNeDeu_Boom_rail.pdf#view=FitH&amp;toolbar=0"></iframe>
+                    </td>
+                    <td class="w-50">
+                        <iframe class="w-100 d-block" height="600" loading="lazy"
+                                title="Boom – BeNe – Mit Bahnlinien in Schwarz-Weiss"
+                                src="Maps/Indicators/Boom_BeNe/BeNeDeu_Boom_rail_bw.pdf#view=FitH&amp;toolbar=0"></iframe>
+                    </td>
+                </tr>
+            </table>
+
+            <table class="table table-bordered">
+                <tr>
+                    <td colspan="2">
+                        <h3 class="h5">Boom – Rhein</h3>
+                        <p class="mb-0">
+                            Die Karten zeigen den Wirtschaftsraum entlang des Rheins.
+                        </p>
+                    </td>
+                </tr>
+                <tr>
+                    <th colspan="2">Übersicht</th>
+                </tr>
+                <tr>
+                    <td class="w-50">
+                        <iframe class="w-100 d-block" height="600" loading="lazy"
+                                title="Boom – Rhein – Übersicht in Farbe"
+                                src="Maps/Indicators/Boom_Rhine/Rhine_Boom_clean.pdf#view=FitH&amp;toolbar=0"></iframe>
+                    </td>
+                    <td class="w-50">
+                        <iframe class="w-100 d-block" height="600" loading="lazy"
+                                title="Boom – Rhein – Übersicht in Schwarz-Weiss"
+                                src="Maps/Indicators/Boom_Rhine/Rhine_Boom_clean_bw.pdf#view=FitH&amp;toolbar=0"></iframe>
+                    </td>
+                </tr>
+                <tr>
+                    <th colspan="2">Mit Rhein und Nebenflüssen</th>
+                </tr>
+                <tr>
+                    <td class="w-50">
+                        <iframe class="w-100 d-block" height="600" loading="lazy"
+                                title="Boom – Rhein – Mit Rhein und Nebenflüssen in Farbe"
+                                src="Maps/Indicators/Boom_Rhine/Rhine_Boom_rhine.pdf#view=FitH&amp;toolbar=0"></iframe>
+                    </td>
+                    <td class="w-50">
+                        <iframe class="w-100 d-block" height="600" loading="lazy"
+                                title="Boom – Rhein – Mit Rhein und Nebenflüssen in Schwarz-Weiss"
+                                src="Maps/Indicators/Boom_Rhine/Rhine_Boom_rhine_bw.pdf#view=FitH&amp;toolbar=0"></iframe>
                     </td>
                 </tr>
             </table>
@@ -180,23 +234,99 @@
                     <td colspan="2">
                         <h3 class="h5">Tristesse</h3>
                         <p class="mb-0">
-                            Die Karte zeigt Sachsen-Anhalt, Thüringen und Sachsen sowie die polnischen Regionen
-                            um Poznań, Wrocław und Łódź.
+                            Die Karten zeigen Sachsen-Anhalt, Thüringen und Sachsen sowie die polnischen Regionen
+                            um Poznań, Wrocław und Łódź. Einige Karten beziehen auch den Norden Tschechiens ein.
                         </p>
                     </td>
                 </tr>
                 <tr>
+                    <th colspan="2">Deutschland, Polen und Tschechien – Übersicht</th>
+                </tr>
+                <tr>
                     <td class="w-50">
-                        <object type="application/pdf" class="w-100" height="600" title="Tristesse in Farbe"
-                                data="Maps/Indicators/Tristesse.pdf#view=FitH">
-                            <a href="Maps/Indicators/Tristesse.pdf">Tristesse in Farbe (PDF)</a>
-                        </object>
+                        <iframe class="w-100 d-block" height="600" loading="lazy"
+                                title="Tristesse – Deutschland, Polen und Tschechien – Übersicht in Farbe"
+                                src="Maps/Indicators/Looser/DePlCz_clean.pdf#view=FitH&amp;toolbar=0"></iframe>
                     </td>
                     <td class="w-50">
-                        <object type="application/pdf" class="w-100" height="600" title="Tristesse in Schwarz-Weiss"
-                                data="Maps/Indicators/Tristesse_bw.pdf#view=FitH">
-                            <a href="Maps/Indicators/Tristesse_bw.pdf">Tristesse in Schwarz-Weiss (PDF)</a>
-                        </object>
+                        <iframe class="w-100 d-block" height="600" loading="lazy"
+                                title="Tristesse – Deutschland, Polen und Tschechien – Übersicht in Schwarz-Weiss"
+                                src="Maps/Indicators/Looser/DePlCz_clean_bw.pdf#view=FitH&amp;toolbar=0"></iframe>
+                    </td>
+                </tr>
+                <tr>
+                    <th colspan="2">Deutschland, Polen und Tschechien – mit Bahnlinien</th>
+                </tr>
+                <tr>
+                    <td class="w-50">
+                        <iframe class="w-100 d-block" height="600" loading="lazy"
+                                title="Tristesse – Deutschland, Polen und Tschechien – mit Bahnlinien in Farbe"
+                                src="Maps/Indicators/Looser/DePlCz_rail.pdf#view=FitH&amp;toolbar=0"></iframe>
+                    </td>
+                    <td class="w-50">
+                        <iframe class="w-100 d-block" height="600" loading="lazy"
+                                title="Tristesse – Deutschland, Polen und Tschechien – mit Bahnlinien in Schwarz-Weiss"
+                                src="Maps/Indicators/Looser/DePlCz_rail_bw.pdf#view=FitH&amp;toolbar=0"></iframe>
+                    </td>
+                </tr>
+                <tr>
+                    <th colspan="2">Deutschland, Polen und Tschechien – mit Bahnlinien und Autobahnen</th>
+                </tr>
+                <tr>
+                    <td class="w-50">
+                        <iframe class="w-100 d-block" height="600" loading="lazy"
+                                title="Tristesse – Deutschland, Polen und Tschechien – mit Bahnlinien und Autobahnen in Farbe"
+                                src="Maps/Indicators/Looser/DePlCz_rail_road.pdf#view=FitH&amp;toolbar=0"></iframe>
+                    </td>
+                    <td class="w-50">
+                        <iframe class="w-100 d-block" height="600" loading="lazy"
+                                title="Tristesse – Deutschland, Polen und Tschechien – mit Bahnlinien und Autobahnen in Schwarz-Weiss"
+                                src="Maps/Indicators/Looser/DePlCz_rail_road_bw.pdf#view=FitH&amp;toolbar=0"></iframe>
+                    </td>
+                </tr>
+                <tr>
+                    <th colspan="2">Deutschland und Polen – Übersicht</th>
+                </tr>
+                <tr>
+                    <td class="w-50">
+                        <iframe class="w-100 d-block" height="600" loading="lazy"
+                                title="Tristesse – Deutschland und Polen – Übersicht in Farbe"
+                                src="Maps/Indicators/Looser/DePlCz_limited_clean.pdf#view=FitH&amp;toolbar=0"></iframe>
+                    </td>
+                    <td class="w-50">
+                        <iframe class="w-100 d-block" height="600" loading="lazy"
+                                title="Tristesse – Deutschland und Polen – Übersicht in Schwarz-Weiss"
+                                src="Maps/Indicators/Looser/DePlCz_limited_clean_bw.pdf#view=FitH&amp;toolbar=0"></iframe>
+                    </td>
+                </tr>
+                <tr>
+                    <th colspan="2">Deutschland und Polen – mit Bahnlinien</th>
+                </tr>
+                <tr>
+                    <td class="w-50">
+                        <iframe class="w-100 d-block" height="600" loading="lazy"
+                                title="Tristesse – Deutschland und Polen – mit Bahnlinien in Farbe"
+                                src="Maps/Indicators/Looser/DePlCz_limited_rail.pdf#view=FitH&amp;toolbar=0"></iframe>
+                    </td>
+                    <td class="w-50">
+                        <iframe class="w-100 d-block" height="600" loading="lazy"
+                                title="Tristesse – Deutschland und Polen – mit Bahnlinien in Schwarz-Weiss"
+                                src="Maps/Indicators/Looser/DePlCz_limited_rail_bw.pdf#view=FitH&amp;toolbar=0"></iframe>
+                    </td>
+                </tr>
+                <tr>
+                    <th colspan="2">Deutschland und Polen – mit Bahnlinien und Autobahnen</th>
+                </tr>
+                <tr>
+                    <td class="w-50">
+                        <iframe class="w-100 d-block" height="600" loading="lazy"
+                                title="Tristesse – Deutschland und Polen – mit Bahnlinien und Autobahnen in Farbe"
+                                src="Maps/Indicators/Looser/DePlCz_limited_rail_road.pdf#view=FitH&amp;toolbar=0"></iframe>
+                    </td>
+                    <td class="w-50">
+                        <iframe class="w-100 d-block" height="600" loading="lazy"
+                                title="Tristesse – Deutschland und Polen – mit Bahnlinien und Autobahnen in Schwarz-Weiss"
+                                src="Maps/Indicators/Looser/DePlCz_limited_rail_road_bw.pdf#view=FitH&amp;toolbar=0"></iframe>
                     </td>
                 </tr>
             </table>
